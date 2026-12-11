@@ -32,7 +32,7 @@
     "kth-node-api-key-strategy": "^3.0.1",
     "kth-node-configuration": "^2.3.1",
     "kth-node-express-routing": "^2.3.2",
-    "mongoose": "^8.24.12",
+    "mongoose": "^8.24.13",
     "passport": "^0.7.0",
     "swagger-ui-dist": "^5.36.0"
   },
