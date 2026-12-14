@@ -24,7 +24,7 @@
     "@kth/appinsights": "^1.1.1",
     "@kth/kth-node-api-common": "^3.0.1",
     "@kth/log": "^4.0.9",
-    "@kth/monitor": "^4.3.3",
+    "@kth/monitor": "^4.4.0",
     "cookie-parser": "^1.4.7",
     "dotenv": "^18.0.10",
     "express": "^4.22.3",
