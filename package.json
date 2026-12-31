@@ -46,7 +46,7 @@
     "jest-extended": "^7.0.0",
     "jest-sonar-reporter": "^2.0.0",
     "lint-staged": "^17.7.1",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "prettier": "^3.10.3"
   },
   "// (prettier)": "configuration version 2020-06-15 - might also reside in .prettierrc.json",
